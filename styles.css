@@ -1,0 +1,208 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  background-color: #000000;
+  color: #e6f2ea;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+h2 {
+  color: #22e06b;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #14793c;
+  display: inline-block;
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #000000;
+  border-bottom: 1px solid #14793c;
+  padding: 12px 0;
+  z-index: 10;
+}
+
+.menu-logo {
+  color: #22e06b;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.menu-links a {
+  color: #e6f2ea;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+
+.menu-links a:hover {
+  color: #22e06b;
+}
+
+.inicio {
+  padding: 150px 0 80px;
+}
+
+.saludo {
+  color: #22e06b;
+  font-size: 1.2rem;
+  margin-bottom: 0;
+}
+
+.inicio h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+.boton {
+  display: inline-block;
+  background-color: #22e06b;
+  color: #000000;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 24px;
+  border: 2px solid #22e06b;
+  border-radius: 6px;
+  margin: 0 8px 8px 0;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.boton:hover {
+  background-color: #000000;
+  color: #22e06b;
+  transform: translateY(-3px);
+}
+
+.boton-borde {
+  background-color: transparent;
+  color: #22e06b;
+}
+
+.boton-borde:hover {
+  background-color: #22e06b;
+  color: #000000;
+}
+
+.seccion {
+  padding: 70px 0;
+}
+
+.caja {
+  background-color: #0d130f;
+  border: 1px solid #14793c;
+  border-radius: 8px;
+  padding: 28px;
+  max-width: 800px;
+}
+
+.habilidad {
+  background-color: #0d130f;
+  border: 1px solid #14793c;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  font-weight: bold;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.habilidad:hover {
+  background-color: #22e06b;
+  color: #000000;
+  transform: translateY(-5px);
+}
+
+.proyecto {
+  background-color: #0d130f;
+  border: 1px solid #14793c;
+  border-radius: 8px;
+  padding: 24px;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.proyecto:hover {
+  transform: translateY(-6px);
+  border-color: #22e06b;
+  box-shadow: 0 8px 20px rgba(34, 224, 107, 0.25);
+}
+
+.proyecto h3 {
+  font-size: 1.3rem;
+  color: #22e06b;
+}
+
+.tecnologias {
+  color: #9bb5a4;
+  font-size: 0.9rem;
+}
+
+.enlace {
+  display: inline-block;
+  margin-right: 20px;
+  color: #22e06b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.enlace:hover {
+  text-decoration: underline;
+}
+
+.contacto .caja,
+#contacto .caja {
+  margin: 0 auto;
+}
+
+.correo {
+  color: #22e06b;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.correo:hover {
+  text-decoration: underline;
+}
+
+.pie {
+  text-align: center;
+  padding: 25px 0;
+  border-top: 1px solid #14793c;
+  color: #9bb5a4;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 767px) {
+  .inicio {
+    padding-top: 130px;
+    text-align: center;
+  }
+
+  .inicio h1 {
+    font-size: 2.1rem;
+  }
+
+  .menu-links a {
+    margin: 0 10px 0 0;
+    font-size: 0.9rem;
+  }
+}
